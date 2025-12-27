@@ -1,5 +1,7 @@
 # JavaFX Personal Identity Calculator
 
+> This project is a JavaFX-based calculator application that doubles as a digital student ID card. This project is a part of a university course work (CSE 331s, 339s, 231s) @ Ain Shams University, Computer and Systems Engineering Department.
+
 ## Overview
 This project is a JavaFX-based calculator application that doubles as a digital student ID card. It implements a production-ready calculator UI and behavior, plus identity information (name, student ID, profile photo). This README serves as the Documentation & Analysis Report required for the deliverables.
 
@@ -158,5 +160,3 @@ Notes: If you see `Can not find WiX tools. Download WiX 3.0 or later` then insta
 - Code is written following MVC: model, controller, and UI components exist in `com.mena.idcalculator.model`, `.controller`, and `.ui` packages.
 - To modify identity details, edit `IdentityPane.java` or replace the `profile.png` in `src/main/resources/assets/images`.
 - To change application metadata used by `jpackage` (name, version, icon), update the commands shown earlier or add relevant Maven plugin configuration.
-
----
